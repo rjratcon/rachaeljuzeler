@@ -97,5 +97,16 @@ window.newsItems = [
     "year": "2026",
     "image": "",
     "linkLabel": ""
+  },
+  {
+    "id": "rasmuson-fellowship-awardee",
+    "title": "Rasmuson Fellowship Awardee",
+    "intro": "I'm honored to recieve a Rasmuson Artist Award Fellowship which will help me build out my studios and house to support an artist residency!",
+    "url": "https://rasmuson.org/news/20-alaska-artists-receive-25000-individual-artist-fellowship/",
+    "source": "Rasmuson Individual Artist Award",
+    "category": "GRANT SUPPORT",
+    "year": "2026-2027",
+    "image": "",
+    "linkLabel": ""
   }
 ];
