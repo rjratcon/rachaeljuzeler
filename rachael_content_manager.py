@@ -2665,7 +2665,7 @@ class RachaelContentManager:
             messagebox.showerror("Error", "A news item with this title already exists. Please use a different title.")
             return
 
-        self.news_data[item_id] = self.normalize_news_item(item_id, {
+        new_item = self.normalize_news_item(item_id, {
             'id': item_id,
             'title': title,
             'intro': intro,
@@ -2676,6 +2676,9 @@ class RachaelContentManager:
             'image': image,
             'linkLabel': link_label
         })
+
+        # Dict order is page order, and the News page shows newest first
+        self.news_data = {item_id: new_item, **self.news_data}
 
         self.sync_news_outputs()
         self.clear_news_form()
